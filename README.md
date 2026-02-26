@@ -1,0 +1,1 @@
+# kgdgl.kanji_flash
